@@ -3838,5 +3838,29 @@ const writeupCatalog = [
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
     "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Hardened Security", "Firewall", "AV Evasion", "Filtered SMB", "Filtered LDAP", "ADWS Enumeration", "ADWS Exploitation", "adwsdomaindump", "SOAPy", "BloodHound", "Attack Path Mapping", "Shadow Credentials", "Kerberos Attacks", "RBCD", "Resource Based Constrained Delegation", "getST.py", "Silver Ticket", "ticketer.py", "WinRM Access", "evil-winrm", "krb5.conf", "Volume Shadow Copy", "vsshadow", "ntds.dit", "SYSTEM", "Credential Extraction", "Domain Compromise"]
+  },
+  {
+    "name": "Walnut",
+    "file": "Wanlut.html",
+    "url": "assets/writeups/Walnut.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Linux", "Simple CTF", "Samba", "LDAP Enumeration", "Credential Extraction", "Credential Reuse", "Network File Share", "nfs-kernel-server", "No Root Squas", "showmount", "gcc", "Root Shell"]
+  },
+  {
+    "name": "New Hire",
+    "file": "New Hire.html",
+    "url": "assets/writeups/New Hire.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Simple CTF", "RID Brutefocing", "Username Discovery", "SMB Share Enumeration", "Sensitive File Disclosure", "KeePass", "Hash Extraction", "Hash Cracking", "Credential Reuse", "WinRM Access" ,"MSSQL Service", "Internal Service", "Port Redirection", "Reverse Tunneling", "chisel.exe", "User Impersonation", "SeImpersonatePrivilege", "GodPotato.exe", "Registry Hives", "SYSTEM", "SAM", "SECURITY", "Local Admin"]
+  },
+  {
+    "name": "Nagoya",
+    "file": "Nagoya.html",
+    "url": "assets/writeups/Nagoya.html",
+    "platform": "Offsec",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Username Discovery", "username-anarchy", "kerbrute", "Password Spraying", "Kerberoasting", "Service Accounts", "rusthound-ce", "bloodyAD", "GenericAll", "Password Change", "WinRM Access", "MSSQL", "Internal Service", "Port Redirection", "Reverse Tunneling", "MSSQL Service Account", "Silver Ticket", "ticketer.py", "SeImpersonatePrivilege", "GodPotato.exe", "Domain Compromise"]
   }
 ];
