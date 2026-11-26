@@ -3859,8 +3859,8 @@ const writeupCatalog = [
     "name": "Nagoya",
     "file": "Nagoya.html",
     "url": "assets/writeups/Nagoya.html",
-    "platform": "Offsec",
-    "range": "10.0.x.x",
+    "platform": "OffSec",
+    "range": "192.168.x.x",
     "tags": ["Windows", "Active Directory", "Username Discovery", "username-anarchy", "kerbrute", "Password Spraying", "Kerberoasting", "Service Accounts", "rusthound-ce", "bloodyAD", "GenericAll", "Password Change", "WinRM Access", "MSSQL", "Internal Service", "Port Redirection", "Reverse Tunneling", "MSSQL Service Account", "Silver Ticket", "ticketer.py", "SeImpersonatePrivilege", "GodPotato.exe", "Domain Compromise"]
   }
 ];
