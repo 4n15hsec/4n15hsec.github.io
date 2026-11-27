@@ -3862,5 +3862,29 @@ const writeupCatalog = [
     "platform": "OffSec",
     "range": "192.168.x.x",
     "tags": ["Windows", "Active Directory", "Username Discovery", "username-anarchy", "kerbrute", "Password Spraying", "Kerberoasting", "Service Accounts", "rusthound-ce", "bloodyAD", "GenericAll", "Password Change", "WinRM Access", "MSSQL", "Internal Service", "Port Redirection", "Reverse Tunneling", "MSSQL Service Account", "Silver Ticket", "ticketer.py", "SeImpersonatePrivilege", "GodPotato.exe", "Domain Compromise"]
+  },
+  {
+    "name": "Slayer",
+    "file": "Slayer.html",
+    "url": "assets/writeups/Slayer.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Simple CTF",  "Credential Reuse", "RDP Access", "PowerShell Console History", "Credential Extraction", "Administrator Access"]
+  },
+  {
+    "name": "Printer Issue",
+    "file": "Printer Issue.html",
+    "url": "assets/writeups/Printer Issue.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Simple CTF", "Web Exploitation", "NTLMv2 Theft", "responder.py", "Hash Cracking", "OS Ticket System", "Credential Discovery", "Credential Reuse", "WinRM Access", "evil-winrm", "Custom Binary", "Binary Forensics", "strings", "PowerShell Configuration", "config.xml", "Local Administrator Credentials", "Administrator Access"]
+  },
+  {
+    "name": "Induction",
+    "file": "Induction.html",
+    "url": "assets/writeups/Induction.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Web Exploitation", "RID Bruteforcing", "Username Discovery", "SMB", "Share Enumeration", "Sensitive File Disclosure", "app.py", "backup.ps1", "White-Box Testing", "Web App Source Code Reading", "Directory Traversal", "Credential Discovery", "PowerShell Script Execution", "impacket-smbserver", "Reverse Shell", "Invoke-PrivescCheck", "Weak Service Permissions", "binPath", "Network Service", "nt authority\\network service", "SeImpersonatePrivilege", "SharpEfsPotato.exe", "SYSTEM"]
   }
 ];
