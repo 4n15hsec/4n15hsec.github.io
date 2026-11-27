@@ -3701,7 +3701,7 @@ const writeupCatalog = [
     "url": "assets/writeups/Orion.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "SMB Share Enumeration", "RID Bruteforcing", "Hash Stealing", "NTLMv2 Theft", "Force Authentication", "Kerberoasting", "BloodHound", "Attack Path Mapping", "DACL Abuse", "GenericWrite", "Shadow Credentials", "ADCS", "ESC1", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "SMB Share Enumeration", "RID Bruteforcing", "Hash Stealing", "NTLMv2 Theft", "Force Authentication", "Kerberoasting", "BloodHound", "Attack Path Mapping", "DACL Abuse", "GenericWrite", "Shadow Credentials", "ADCS", "ESC1", "Domain Compromise"]
   },
   {
     "name": "ShadowGate",
@@ -3717,7 +3717,7 @@ const writeupCatalog = [
     "url": "assets/writeups/Welcome.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Share Enumeration", "Hash Cracking", "pdf2john", "Default Credentials", "DACL Abuse", "Attack Path Mapping", "BloodHound", "GenericAll", "ForceChangePassword", "ADCS", "ESC1", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Share Enumeration", "Hash Cracking", "pdf2john", "Default Credentials", "DACL Abuse", "Attack Path Mapping", "BloodHound", "GenericAll", "ForceChangePassword", "ADCS", "ESC1", "Domain Compromise"]
   },
   {
     "name": "Arasaka",
@@ -3725,7 +3725,7 @@ const writeupCatalog = [
     "url": "assets/writeups/Arasaka.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Kerberoasting", "Hash Cracking", "Credential Reuse", "DACL Abuse", "GenericAll", "GenericWrite", "ADCS", "ESC1", "ldap-shell", "Password Change", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Kerberoasting", "Hash Cracking", "Credential Reuse", "DACL Abuse", "GenericAll", "GenericWrite", "ADCS", "ESC1", "ldap-shell", "Password Change", "Domain Compromise"]
   },
   {
     "name": "ShareThePain",
@@ -3733,7 +3733,7 @@ const writeupCatalog = [
     "url": "assets/writeups/ShareThePain.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Share Enumeration", "RID Bruteforcing", "Hash Stealing", "NTLMv2 Theft", "Force Authentication", "DACL Abuse", "BloodHound", "Attack Path Mapping", "GenericAll", "Password Change", "Port Forwarding", "chisel", "MSSQL", "enable_xp_cmdshell", "Remote Code Execution", "SeImpersonatePrivilege", "GodPotato.exe", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Share Enumeration", "RID Bruteforcing", "Hash Stealing", "NTLMv2 Theft", "Force Authentication", "DACL Abuse", "BloodHound", "Attack Path Mapping", "GenericAll", "Password Change", "Port Forwarding", "chisel", "MSSQL", "enable_xp_cmdshell", "Remote Code Execution", "SeImpersonatePrivilege", "GodPotato.exe", "Domain Compromise"]
   },
   {
     "name": "Sysco",
@@ -3741,7 +3741,7 @@ const writeupCatalog = [
     "url": "assets/writeups/Sysco.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "AS-REP Roasting", "Hash Cracking", "Web Recon", "RoundCube", "Credential Reuse", "BloodHound", "LNK Forensics", "GPO", "Default Domain Policy", "GPO Abuse", "gpoabuse.py", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "AS-REP Roasting", "Hash Cracking", "Web Recon", "RoundCube", "Credential Reuse", "BloodHound", "LNK Forensics", "GPO", "Default Domain Policy", "GPO Abuse", "gpoabuse.py", "Domain Compromise"]
   },
   {
     "name": "Lumon",
@@ -3749,7 +3749,7 @@ const writeupCatalog = [
     "url": "assets/writeups/Lumon.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Web Recon", "Hash Stealing", "NTLMv2 Theft", "Force Authentication", "DACL Abuse", "ForceChangePassword", "LAPS", "LDAP Enumeration", "DCC2", "Hash Cracking", "Credential Reuse", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Web Recon", "Hash Stealing", "NTLMv2 Theft", "Force Authentication", "DACL Abuse", "ForceChangePassword", "LAPS", "LDAP Enumeration", "DCC2", "Hash Cracking", "Credential Reuse", "Domain Compromise"]
   },
   {
     "name": "Martini",
@@ -3765,7 +3765,7 @@ const writeupCatalog = [
     "url": "assets/writeups/Past.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "RID Bruteforcing", "Username Discovery", "Timeroasting", "Credential Reuse", "Credential Discovery", "BloodHound", "Attack Path Mapping", "DACL Abuse", "RBCD", "Resource Based Constrained Delegation", "bloodyAD", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "RID Bruteforcing", "Username Discovery", "Timeroasting", "Credential Reuse", "Credential Discovery", "BloodHound", "Attack Path Mapping", "DACL Abuse", "RBCD", "Resource Based Constrained Delegation", "bloodyAD", "Domain Compromise"]
   },
   {
     "name": "Messenger",
@@ -3773,7 +3773,7 @@ const writeupCatalog = [
     "url": "assets/writeups/Messenger.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Kerberoasting", "Hash Cracking", "DACL Abuse", "AddSelf", "GenericWrite", "Credential Discovery", "BloodHound", "Attack Path Mapping", "WinRM", "RunasCs.exe", "SeBackupPrivilege", "SeRestorePrivilege", "Enable-Privilege.ps1", "Registry Hives", "SAM", "SYSTEM", "Output Messenger Server", "Port Forwarding", "chisel", "WriteDacl", "Domain Object", "DCSync", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Kerberoasting", "Hash Cracking", "DACL Abuse", "AddSelf", "GenericWrite", "Credential Discovery", "BloodHound", "Attack Path Mapping", "WinRM", "RunasCs.exe", "SeBackupPrivilege", "SeRestorePrivilege", "Enable-Privilege.ps1", "Registry Hives", "SAM", "SYSTEM", "Output Messenger Server", "Port Forwarding", "chisel", "WriteDacl", "Domain Object", "DCSync", "Domain Compromise"]
   },
   {
     "name": "HSM Range: BitStream",
@@ -3781,7 +3781,7 @@ const writeupCatalog = [
     "url": "assets/writeups/Range_BitStream.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Web Recon", "Chain Attack", "XSS", "Cross Site Scripting", "Cookie Stealing", "IDOR", "MSSQL", "xp_cmdshell", "Remote Code Execution", "SeImpersonatePrivilege", "GodPotato.exe", "nc.exe", "Credential Extraction", "SAM", "SECURITY", "SYSTEM", "DCC2", "Registry Hives", "ligolo", "Pivoting", "Tunneling", "Kerberoast", "Hash Cracking", "Attack Path Mapping", "BloodHound", "GenericAll", "bloodyAD", "Share Enumeration", "Credential Reuse", "GetChangesAll", "GetChanges", "Domain Object", "DCSync", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Web Recon", "Chain Attack", "XSS", "Cross Site Scripting", "Cookie Stealing", "IDOR", "MSSQL", "xp_cmdshell", "Remote Code Execution", "SeImpersonatePrivilege", "GodPotato.exe", "nc.exe", "Credential Extraction", "SAM", "SECURITY", "SYSTEM", "DCC2", "Registry Hives", "ligolo", "Pivoting", "Tunneling", "Kerberoast", "Hash Cracking", "Attack Path Mapping", "BloodHound", "GenericAll", "bloodyAD", "Share Enumeration", "Credential Reuse", "GetChangesAll", "GetChanges", "Domain Object", "DCSync", "Domain Compromise"]
   },
   {
     "name": "404Bank",
@@ -3789,7 +3789,7 @@ const writeupCatalog = [
     "url": "assets/writeups/404Bank.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Web Recon", "File Forensics", "Credential Extraction", "Username Discovery", "kerbrute", "DACL Abuse", "Shadow Credentials", "pywhisker", "ForceChangePassword", "AddMember", "bloodyAD", "Remote Desktop Users", "xfreerdp", "Thunderbird", "Credential Reuse", "Enabling Disabled Accounts", "AD CS", "ESC4", "ESC1", "certipy-ad", "Chain Exploitation", "cewl", "Hash Cracking", "Internal Services", "Attack Path Mapping", "BloodHound", "GenericWrite", "bloodyAD", "Share Enumeration", "Credential Reuse", "DCSync", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Web Recon", "File Forensics", "Credential Extraction", "Username Discovery", "kerbrute", "DACL Abuse", "Shadow Credentials", "pywhisker", "ForceChangePassword", "AddMember", "bloodyAD", "Remote Desktop Users", "xfreerdp", "Thunderbird", "Credential Reuse", "Enabling Disabled Accounts", "AD CS", "ESC4", "ESC1", "certipy-ad", "Chain Exploitation", "cewl", "Hash Cracking", "Internal Services", "Attack Path Mapping", "BloodHound", "GenericWrite", "bloodyAD", "Share Enumeration", "Credential Reuse", "DCSync", "Domain Compromise"]
   },
   {
     "name": "City Council",
@@ -3829,7 +3829,7 @@ const writeupCatalog = [
     "url": "assets/writeups/StellarComms.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "FTP Anonymous Access", "Credential Extraction", "Kerberoasting", "DACL Abuse", "BloodHound", "bloodyAD", "WriteOwner", "ForceChangePassword", "WinRM", "evil-winrm", "Mozilla Firefox", "firepwd.py", "Credential Reuse", "WriteDacl", "GMSA", "GetChanges", "GetChangesAll", "GetChangesInFilteredSet", "DCSync", "Credential Extraction", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "FTP Anonymous Access", "Credential Extraction", "Kerberoasting", "DACL Abuse", "BloodHound", "bloodyAD", "WriteOwner", "ForceChangePassword", "WinRM", "evil-winrm", "Mozilla Firefox", "firepwd.py", "Credential Reuse", "WriteDacl", "GMSA", "GetChanges", "GetChangesAll", "GetChangesInFilteredSet", "DCSync", "Credential Extraction", "Domain Compromise"]
   },
   {
     "name": "Millennium",
