@@ -3886,5 +3886,37 @@ const writeupCatalog = [
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
     "tags": ["Windows", "Web Exploitation", "RID Bruteforcing", "Username Discovery", "SMB", "Share Enumeration", "Sensitive File Disclosure", "app.py", "backup.ps1", "White-Box Testing", "Web App Source Code Reading", "Directory Traversal", "Credential Discovery", "PowerShell Script Execution", "impacket-smbserver", "Reverse Shell", "Invoke-PrivescCheck", "Weak Service Permissions", "binPath", "Network Service", "nt authority\\network service", "SeImpersonatePrivilege", "SharpEfsPotato.exe", "SYSTEM"]
+  },
+  {
+    "name": "Shadow Gate 2",
+    "file": "Shadow Gate 2.html",
+    "url": "assets/writeups/Shadow Gate 2.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitaiton", "Complex Network", "Web Exploitaiton", "VHOST Fuzzing", "SQL Injection", "Authentication Bypass", "NTLMv2 Theft", "responder", "ntlm_theft", "Authentication Coercion", "LNK", "Hash Cracking", "Attack Path Mapping", "AWDS", "awdsdomaindump", "WriteOwner", "svc_mssql", "MSSQL", "xp_dirtee", "GenericAll", "WriteOwner", "ForceChangePassword", "STATUS_INVALID_LOGON_HOURS", "bloodyAD", "logonHours", "Tombstone Objects", "Deleted AD Objects", "Restore-ADObject", "ADCS", "ESC3", "Domain Compromise"]
+  },
+  {
+    "name": "Sentinel",
+    "file": "Sentinel.html",
+    "url": "assets/writeups/Sentinel.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Assumed Breach", "Multi Chain Exploitaiton", "Complex Network", "Web Exploitaiton", "VHOST Fuzzing", "Sensitive File Disclosure", "Credential Extraction", "Password Bruteforcing", "zip2john", "Mask Attack", "Credential Stuffing", "Share Enumeration", "Git", "Credential Reuse", "bloodyAD", "LAPSv2", "LAPSv2_decryptor", "Scheduled Tasks", "Tombstone Objects", "Deleted AD Objects", "Restore AD Objects", "bloodyAD", "Custom Binary", "config.xml", "gMSA", "ReadGMSAPAssword", "Targeted Kerberoasting", "LDAP Enumeration", "Password Disclosure", "Group Policy", "Privileged Account", "Domain Compromise"]
+  },
+  {
+    "name": "Triathlon",
+    "file": "Triathlon.html",
+    "url": "assets/writeups/Triathlon.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Multiple Hosts", "Targeted Attack", "Username Enumeration", "kerbrute", "Valid Username", "Blind Kerberoasting", "Share Enumeration", "Write Access", "NTLMv2 Theft", "responder", "slinky", "NTLM Relay", "ntlmrelayx.py", "Local Admin Access", "SAM Dumping", "Enable RestrictedAdminMode", "Pass-the-hash", "RDP Access", "DCC2 Hash", "john", "Hash Cracking", "Credential Reuse", "AD CS", "ESC7", "Vulnerable Certificate Authority", "ManageCA", "add-officer", "Domain Compromise"]
+  },
+  {
+    "name": "HSM Defense",
+    "file": "HSM Defense.html",
+    "url": "assets/writeups/HSM Defense.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Web Exploitation", "Spearphishing", "File Upload", "Job Application", "ODT", "ODT Phishing", "Force Authentication", "badodt.py", "swaks", "Email", "responder.py", "NTLMv2 Authentication", "Hash Cracking", "VHOST Fuzzing", "Sensitive Application Disclosure", "IT Support Ticket System", "Password Bruteforcing", "WriteOwner", "ForceChangePassword", "logonHours", "bloodyAD", "WinRM", "evil-winrm", "MariaDB", "Credential Discovery", "OU Exploitation", "Targeted Kerberoasting", "Encryption Downgrade", "RC4", "msDS-SupportedEncryptionTypes", "GenericAll", "RDP Access", "Custom Binary", "Honeypot", "Credential Exposure", "Credential Stealing", "Service Accounts", "Constrained Delegation", "GenericWrite", "msDS-AllowedToDelegateTo", "TRUSTED_TO_AUTH_FOR_DELEGATION", "Rubeus", "getST", "Domain Compromise"]
   }
 ];
