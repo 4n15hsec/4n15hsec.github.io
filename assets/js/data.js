@@ -3917,6 +3917,38 @@ const writeupCatalog = [
     "url": "assets/writeups/HSM Defense.html",
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Web Exploitation", "Spearphishing", "File Upload", "Job Application", "ODT", "ODT Phishing", "Force Authentication", "badodt.py", "swaks", "Email", "responder.py", "NTLMv2 Authentication", "Hash Cracking", "VHOST Fuzzing", "Sensitive Application Disclosure", "IT Support Ticket System", "Password Bruteforcing", "WriteOwner", "ForceChangePassword", "logonHours", "bloodyAD", "WinRM", "evil-winrm", "MariaDB", "Credential Discovery", "OU Exploitation", "Targeted Kerberoasting", "Encryption Downgrade", "RC4", "msDS-SupportedEncryptionTypes", "GenericAll", "RDP Access", "Custom Binary", "Honeypot", "Credential Exposure", "Credential Stealing", "Service Accounts", "Constrained Delegation", "GenericWrite", "msDS-AllowedToDelegateTo", "TRUSTED_TO_AUTH_FOR_DELEGATION", "Rubeus", "getST", "Domain Compromise"]
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Web Recon", "Web Exploitation", "Spearphishing", "File Upload", "Job Application", "ODT", "ODT Phishing", "Force Authentication", "badodt.py", "swaks", "Email", "responder.py", "NTLMv2 Authentication", "Hash Cracking", "VHOST Fuzzing", "Sensitive Application Disclosure", "IT Support Ticket System", "Password Bruteforcing", "WriteOwner", "ForceChangePassword", "logonHours", "bloodyAD", "WinRM", "evil-winrm", "MariaDB", "Credential Discovery", "OU Exploitation", "Targeted Kerberoasting", "Encryption Downgrade", "RC4", "msDS-SupportedEncryptionTypes", "GenericAll", "RDP Access", "Custom Binary", "Honeypot", "Credential Exposure", "Credential Stealing", "Service Accounts", "Constrained Delegation", "GenericWrite", "msDS-AllowedToDelegateTo", "TRUSTED_TO_AUTH_FOR_DELEGATION", "Rubeus", "getST", "Domain Compromise"]
+  },
+  {
+    "name": "Casper",
+    "file": "Casper.html",
+    "url": "assets/writeups/Casper.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Web Recon", "GitLab", "Sensitive Credential Disclosure", "Credential Reuse", "bloodyAD", "msDS-KeyCredentialLink", "Shadow Credentials", "ESC14", "altSecurityIdentities", "Account Takeover", "gMSA", "Group Managed Service Accounts", "msDS-GroupMSAMembership", "WRITE", "SDDL", "Modify SDDL", "GenericWrite", "UPN Spoofing", "GenericWrite", "userPrincipalName", "GSSAPI over SSH", "SSH Access", "Custom Script", "Arithmetic Operation Vulnerability", "Root Access", "Keytab Files", "keytabextract.py", "Credential Extraction", "CertiGhost", "DCSync", "Domain Compromise"]
+  },
+  {
+    "name": "Nova Forge",
+    "file": "Nova Forge.html",
+    "url": "assets/writeups/Nova Forge.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Web Recon", "VHOST Fuzzing", "Web Exploitation", "File Upload", "Spearphishing", "ntlm_theft.py", "responder", "swaks", "XML", "NTLMv2 Theft", "Force Authentication", "Hash Stealing", "Hash Cracking", "bloodyAD", "Deleted Objects", "GenericAll", "Restore Deleted Object", "msDS-SupportedEncryptionTypes", "RC4", "Encryption Downgrade", "Targeted Kerberoasting", "WriteDacl", "WriteOwner", "ForceChangePassword", "OU Exploitation", "WinRM Access", "evil-winrm", "Opera Browser", "hack-browser-data", "Credential Extraction", "password.json", "Internal Service", "chisel", "Reverse Port Forwarding", "Internal Web Application", "Disabled SMB Signing", "Add DNS Record", "dnsRecord", "Authentication Coercion", "coerce_plus", "PowerShell Console History", "WriteSPN", "AddMember", "Remove Protected Users", "Live SPN Jacking", "Domain Compromise"]
+  },
+  {
+    "name": "CTOS",
+    "file": "CTOS.html",
+    "url": "assets/writeups/CTOS.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Multiple Hosts", "Web Recon", "Web Exploitation", "SQL Injection", "Authentication Bypass", "Sensitive File Exposure", "Web App Source Code Reading", "White-Box Testing", "Insecure Deserialisation", "RCE", "pickle.loads()", "Custom Exploit", "SSH Persistence", "SSH Access", "Custom Script", "backup.sh", "Symlink Privilege Escalation", "disk Group", "df PrivEsc", "Private SSH Key Access", "Root Access", "keytab", "keytabextract.py", "Credential Extraction", "Valid Domain Credentials", "Password Policy Document", "Targeted Password Policy", "Password Generation", "Password Bruteforcing", "WinRM Access", "evil-winrm", "Custom Binary", "CTOSInventorySvc", "Service", "Misconfigured Service", "binPath", "RDP Access", "KeePass Database", "keepass2john", "Hash Cracking", "GenericWrite", "Shadow Credentials", "Group Policy Attack", "Default Domain Controllers Policy", "GPO Abuse", "pyGPOAbuse", "GenericAll", "gpudate", "Domain Compromise"]
+  },
+  {
+    "name": "Nova Cart",
+    "file": "Nova Cart.html",
+    "url": "assets/writeups/Nova Cart.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Web Recon", "Web Exploitation", "SQL Injection", "sqlmap", "Database Dumping", "SHA256", "Hash Cracking", "Valid Domain Credentials", "GenericWrite", "Account Takeover", "Targeted Kerberoasting", "Credential Reuse", "Internal Web App Access", "Directory Traversal", "LFI", "Share Enumeration", "Credential Extraction", "Jenkins Access", "Script Console", "Reverse Shell", "Limited Access", "RemotePotato0.exe", "Force Authentication", "NTLMv2 Theft", "WriteOwner", "ForceChangePassword", "bloodyAD", "userAccountControl", "WRITE", "Enable Account", "WinRM Access", "PowerShell Console History", "Recycle Bin", "Restore Files", "KeePass Configuration File", "Credential Extraction", "Custom PowerShell Scripts", "OU Exploitation", "RDP Access", "Linux", "SSH Access", "Password Reuse", "SUDO Abuse", "apache2", ".bash_history", "AllowedToDelegate", "findDelegation.py", "Constrained Delegation", "Remove Protected Users", "Highly Privileged Domain User", "Exchange Operations Group", "WriteDacl", "Domain Object", "add dcsync", "DCSync", "Domain Compromise"]
   }
 ];
