@@ -3776,14 +3776,6 @@ const writeupCatalog = [
     "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Kerberoasting", "Hash Cracking", "DACL Abuse", "AddSelf", "GenericWrite", "Credential Discovery", "BloodHound", "Attack Path Mapping", "WinRM", "RunasCs.exe", "SeBackupPrivilege", "SeRestorePrivilege", "Enable-Privilege.ps1", "Registry Hives", "SAM", "SYSTEM", "Output Messenger Server", "Port Forwarding", "chisel", "WriteDacl", "Domain Object", "DCSync", "Domain Compromise"]
   },
   {
-    "name": "HSM Range: BitStream",
-    "file": "Range_BitStream.html",
-    "url": "assets/writeups/Range_BitStream.html",
-    "platform": "Hack Smarter",
-    "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Web Recon", "Chain Attack", "XSS", "Cross Site Scripting", "Cookie Stealing", "IDOR", "MSSQL", "xp_cmdshell", "Remote Code Execution", "SeImpersonatePrivilege", "GodPotato.exe", "nc.exe", "Credential Extraction", "SAM", "SECURITY", "SYSTEM", "DCC2", "Registry Hives", "ligolo", "Pivoting", "Tunneling", "Kerberoast", "Hash Cracking", "Attack Path Mapping", "BloodHound", "GenericAll", "bloodyAD", "Share Enumeration", "Credential Reuse", "GetChangesAll", "GetChanges", "Domain Object", "DCSync", "Domain Compromise"]
-  },
-  {
     "name": "404Bank",
     "file": "404Bank.html",
     "url": "assets/writeups/404Bank.html",
@@ -3814,14 +3806,6 @@ const writeupCatalog = [
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
     "tags": ["Windows", "Linux", "Active Directory", "Multi Chain Exploitation", "Web Recon", "Jenkins", "Default Credentials", "Groovy", "SUDO Abuse", "Command Injection", "SSH Persistence", "keytab", "keytabextract.py", "AES256", "bloodyAD", "AD CS", "certipy-ad", "ESC1", "ESC4", "Add Computer", "Chain Exploit", "LDAP Shell", "Lateral Movement", "Domain Compromise"]
-  },
-  {
-    "name": "HSM Range: DarkHaven",
-    "file": "Range_DarkHaven.html",
-    "url": "assets/writeups/Range_DarkHaven.html",
-    "platform": "Hack Smarter",
-    "range": "10.0.x.x",
-    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Web Recon", "Web Exploitation", "MSSQL", "xp_cmdshell", "Remote Code Execution", "KeePass Database", "Credential Reuse", "Share Enumeration", "Password Spraying", "LLMNR/NBT-NS Poisoning", "Inveigh.ps1", "AV Evasion", "NTLMv2", "Hash Cracking", "RDP Access", "mstsc.exe", "GMSA", "Binary Forensics", "Credential Extraction", "strings", "Intra-Forest Trust Compromise", "SID History Abuse", "Golden Ticket", "Domain Compromise"]
   },
   {
     "name": "StellarComms",
@@ -3950,5 +3934,37 @@ const writeupCatalog = [
     "platform": "Hack Smarter",
     "range": "10.0.x.x",
     "tags": ["Windows", "Linux", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Web Recon", "Web Exploitation", "SQL Injection", "sqlmap", "Database Dumping", "SHA256", "Hash Cracking", "Valid Domain Credentials", "GenericWrite", "Account Takeover", "Targeted Kerberoasting", "Credential Reuse", "Internal Web App Access", "Directory Traversal", "LFI", "Share Enumeration", "Credential Extraction", "Jenkins Access", "Script Console", "Reverse Shell", "Limited Access", "RemotePotato0.exe", "Force Authentication", "NTLMv2 Theft", "WriteOwner", "ForceChangePassword", "bloodyAD", "userAccountControl", "WRITE", "Enable Account", "WinRM Access", "PowerShell Console History", "Recycle Bin", "Restore Files", "KeePass Configuration File", "Credential Extraction", "Custom PowerShell Scripts", "OU Exploitation", "RDP Access", "SSH Access", "Password Reuse", "SUDO Abuse", "apache2", ".bash_history", "AllowedToDelegate", "findDelegation.py", "Constrained Delegation", "Remove Protected Users", "Highly Privileged Domain User", "Exchange Operations Group", "WriteDacl", "Domain Object", "add dcsync", "DCSync", "Domain Compromise"]
+  },
+  {
+    "name": "Range: BitStream",
+    "file": "HSM Range_ BitStream.html",
+    "url": "assets/writeups/HSM Range_ BitStream.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Web Recon", "Chain Attack", "XSS", "Cross Site Scripting", "Cookie Stealing", "IDOR", "MSSQL", "xp_cmdshell", "Remote Code Execution", "SeImpersonatePrivilege", "GodPotato.exe", "nc.exe", "Credential Extraction", "SAM", "SECURITY", "SYSTEM", "DCC2", "Registry Hives", "ligolo", "Pivoting", "Tunneling", "Kerberoast", "Hash Cracking", "Attack Path Mapping", "BloodHound", "GenericAll", "bloodyAD", "Share Enumeration", "Credential Reuse", "GetChangesAll", "GetChanges", "Domain Object", "DCSync", "Domain Compromise"]
+  },
+  {
+    "name": "Range: DarkHaven",
+    "file": "HSM Range_ DarkHaven.html",
+    "url": "assets/writeups/HSM Range_ DarkHaven.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Active Directory", "Multi Chain Exploitation", "Web Recon", "Web Exploitation", "MSSQL", "xp_cmdshell", "Remote Code Execution", "KeePass Database", "Credential Reuse", "Share Enumeration", "Password Spraying", "LLMNR/NBT-NS Poisoning", "Inveigh.ps1", "AV Evasion", "NTLMv2", "Hash Cracking", "RDP Access", "mstsc.exe", "GMSA", "Binary Forensics", "Credential Extraction", "strings", "Intra-Forest Trust Compromise", "SID History Abuse", "Golden Ticket", "Domain Compromise"]
+  },
+  {
+    "name": "Range: BlackRiver Technologies",
+    "file": "HSM Range: BlackRiver Technologies.html",
+    "url": "assets/writeups/HSM Range_ BlackRiver Technologies.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Linux", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Web Recon", "Multiple Hosts", "Web Exploitation", "WordPress 6.9.4", "wpscan", "wp2shell", "RCE", "Credential Extraction", "SSH Access", "Ligolo", "Tunneling", "Network Pivoting", "Valid Domain Credentials", "SMB", "Share Enumertion", "Sensitive File Disclosure", "bloodyAD", "GenericAll", "Add Root", "ksu", "keytab", "keytabextract.py", "Credential Reuse", "WRITE share", "slinky", "responder", "NTLM Relaying", "ntlmrelayx", "WriteOwner", "Logon Script", "Reverse Shell", "Scheduled Task", "schtasks", "Backup", "DCSync", "Domain Compromise", "Cross-Forest Attack", "gMSA", "findDelegation", "Constrained Delegation", "servicePrincipalName", "Service Accounts", "Forest Compromise"]
+  },
+  {
+    "name": "Range: Westbridge University",
+    "file": "HSM Range_ Westbridge University.html",
+    "url": "assets/writeups/HSM Range_ Westbridge University.html",
+    "platform": "Hack Smarter",
+    "range": "10.0.x.x",
+    "tags": ["Windows", "Linux", "Active Directory", "Multi Chain Exploitation", "Complex Network", "Web Recon", "Multiple Hosts", "Web Exploitation", "Password Bruteforcing", "hydra", "POST Request", "LDAP Injection Enumeration", "Username Discovery", "Blind Kerberoasting", "Hash Cracking", "Valid Domain Credentials", "MSSQL Access", "Silver Ticket", "Group ID Injection", "ticketer", "SeImpersonatePrivilege", "GodPotato.exe", "Enable Restricted Admin Mode", "Sensitive File Disclosure", "Westbridge.bak", "MSSQL Backup File", "Credential Discovery", "Hash Cracking", "Credential Reuse", "OU Exploitation", "distinguishedName", "WRITE", "Share Access", "Sensitive File Disclosure", "webserver_monitor.ps1", "DNS Record Modification", "dnsRecord", "NTLMv2 Theft", "responder", "bloodyAD", "Shadow Credentials", "AllowedToDelegateTo", "Constrained Delegation", "SSH Access", "Cronjob", "Privilege Escalation", "Credential Exposure", "bcrypt", "Hash Cracking", "keytab", "keytabextract.py", "GenericAll", "logonHours", "STATUS_INVALID_LOGON_HOURS", "PowerShell Credential Object", "Export-Clixml", "Default Credentials", "Password Spraying", "Tombstone Objects", "Deleted AD Objects", "Restore-ADObject", "ADCS", "ESC4", "SMARTCARDAUTHENTICATION", "ldap-shell", "Domain Compromise", "KeePass", "Ligolo", "Network Pivoting", "Double Pivoting", "Hardened Security", "LDAP", "PowerView", "Rubeus", "Kerberoast", "Web Application Compromise", "SeImpersonatePrivilege", "CrystalPotato.exe", "RBCD", "Resource Based Constrained Delegation", "GenericWrite", "Forest Compomrise"]
   }
 ];
